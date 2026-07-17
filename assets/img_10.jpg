@@ -1,0 +1,189 @@
+
+<!DOCTYPE html>
+<html lang="cs" class="no-js msie">
+	<head itemscope="" itemtype="http://schema.org/WebSite"> 
+  
+      	<meta charset="utf-8">     
+      
+      	<title>Levné interiérové dveře, Interiérové dveře do bytu</title>
+      	
+      	<base href="https://www.dvere-levne.eu/">
+      
+      	<meta name="viewport" content="width=device-width, initial-scale=1">   
+      	<meta name="description" content="Sestavte si své interiérové dveře přesně dle Vašeho přání, interiérové dveře do bytu, dveře, včetně zárubní">
+      	<meta name="author" content="Dveře levně">  
+      	<meta name="generator" content="core1/BasicCMS">
+      	<meta name="distributor" content="Dveře levně">
+      	<meta name="rating" content="General">
+      	<meta name="robots" content="All">
+      
+      	<meta name="dcterms.title" content="Levné interiérové dveře, Interiérové dveře do bytu">
+      	<meta name="dcterms.contributor" content="Dveře levně">
+      	<meta name="dcterms.creator" content="Dveře levně">
+      	<meta name="dcterms.publisher" content="Dveře levně">
+      	<meta name="dcterms.description" content="Sestavte si své interiérové dveře přesně dle Vašeho přání, interiérové dveře do bytu, dveře, včetně zárubní">
+      	<meta name="dcterms.rights" content="core1/BasicCMS">  
+      	<meta name="web_author" content="core1.agency">
+
+      
+      	<meta property="og:type" content="og:website">
+        
+      	<meta property="og:url" content="https://www.dvere-levne.eu">
+      	<meta property="og:title" content="Levné interiérové dveře, Interiérové dveře do bytu">
+      	<meta property="og:description" content="Sestavte si své interiérové dveře přesně dle Vašeho přání, interiérové dveře do bytu, dveře, včetně zárubní">
+      	<meta property="og:image" content="https://cdn.core1.cz/client/d/dvere-levne.eu/og-img.png">
+      	<meta property="og:site_name" content="Dveře levně">
+      	<meta property="og:locale" content="cs_CZ">
+      	<meta property="fb:app_id" content="868376616653178">
+        
+      	<meta name="application-name" content="Dveře levně">
+      	<meta name="msapplication-TileColor" content="#FFFFFF">
+      	<meta name="msapplication-TileImage" content="/themes/frontend/fav/mstile-144x144.png"> 
+      	<meta name="msapplication-square70x70logo" content="/themes/frontend/fav/mstile-70x70.png">
+      	<meta name="msapplication-square150x150logo" content="/themes/frontend/fav/mstile-150x150.png">
+      	<meta name="msapplication-wide310x150logo" content="/themes/frontend/fav/mstile-310x150.png">
+      	<meta name="msapplication-square310x310logo" content="/themes/frontend/fav/mstile-310x310.png">
+
+        <meta name="google-site-verification" content="ilaDx_qzY0fLMQc3mE63ovBM9XDidY_cX3d4qKuZTtM"/>
+      
+      	<link rel="icon" type="image/png" href="/themes/frontend/fav/favicon-16x16.png" sizes="16x16">
+      	<link rel="icon" type="image/png" href="/themes/frontend/fav/favicon-32x32.png" sizes="32x32">
+      	<link rel="icon" type="image/png" href="/themes/frontend/fav/favicon-96x96.png" sizes="96x96">
+      	<link rel="icon" type="image/png" href="/themes/frontend/fav/favicon-128.png" sizes="128x128">
+      	<link rel="icon" type="image/png" href="/themes/frontend/fav/favicon-196x196.png" sizes="196x196">
+      
+      	<link rel="dns-prefetch" href="https://cdnjs.com/"> 
+      	<link rel="dns-prefetch" href="https://ajax.googleapis.com">
+      	<link rel="dns-prefetch" href="https://fonts.googleapis.com">
+      	<link rel="dns-prefetch" href="https://www.googletagmanager.com">
+      	<link rel="dns-prefetch" href="https://www.google-analytics.com">     
+        
+      	<link rel="stylesheet" href="/themes/frontend/css/app.min.build.1705484251.css">
+       
+      	<!--[if lte IE 8]>
+       		<script src="https://cdn.core1.cz/static/js/ie.polyfill.min.js"></script>
+      	<![endif]--> 
+      	
+      	<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.5.1/jquery.min.js"></script>
+		
+	</head>
+  	<body data-language="cs_CZ">
+    	<header>
+ 			<nav>
+  				<div class="logo-menu">
+  					<h1 class="logo">
+       					<a href="/" title="Dveře levně" aria-label="Dveře levně">
+    						<picture>
+         						<source type="image/svg+xml" srcset="/themes/frontend/img/logo.svg">
+         						<img src="/themes/frontend/img/logo.png" alt="Dveře levně" width="115" height="42">
+        					</picture>
+       					</a>
+       					<span class="alt-logo">Dveře levně</span>
+      				</h1>
+      				<input id="menu-button" type="checkbox">
+      				<label for="menu-button">
+      					<span class="dashes">
+           					<span class="dash"></span>
+           					<span class="dash"></span>
+           					<span class="dash"></span>
+           				</span>
+      				</label>
+      				<div class="menu-wrapper">
+       					<div class="menu">
+                  			<ul>
+                   				<li><a href="/" title="Home" aria-label="Home">Home</a></li>
+                   				<li><a href="/reference" title="Reference" aria-label="Reference">Reference</a></li>
+                   				<li><a href="/tutorial" title="Tutoriál" aria-label="Tutoriál">Tutoriál</a></li>
+                   				<li><a href="/kontakt" title="Kontakt" aria-label="Kontakt">Kontakt</a></li>
+                   			</ul>
+                   			<a class="need-help-box" href="tel:+420722374128" title="722 374 128" aria-label="722 374 128">
+                   				<span>Potřebujete poradit?</span>
+                   				<span>Zavolejte nám</span>
+                   				<span>722 374 128</span>
+                   			</a>
+                   			<div class="designer">
+            					&copy; 2026 Dveře levně<br>Vytvořila Jedničková Digitální agentura <a href="https://www.core1.agency" target="_blank" title="Jedničková Digitální agentura core1" aria-label="Jedničková Digitální agentura core1" rel="noopener"></a>
+           					</div>
+       					</div>
+      				</div>
+  				</div>
+  				<div class="cart-button">
+  					<a class="cart-icon" href="/kosik" title="Košík" aria-label="Košík" data-count="0"></a>
+  					<input type="checkbox" id="form-toggle">
+  					<label class="button" for="form-toggle"><span>Nevíte si rady?</span></label>			
+                	<form class="form-contact" action="/inc/eshop_save.php" method="post">
+                		<p>Zavolejte na telefonní číslo <span>722 374 128</span> nebo vyplňte formulář níže a my Vám zavoláme zpět</p>	
+                    	<div class="form-group">
+                    		<label class="sr-only" for="f[telefon]">Telefon</label>
+                    		<input type="text" name="f[telefon]" id="f[telefon]" placeholder="Telefon">
+                    	</div>
+                    	<div class="form-group">
+                        	<label class="sr-only" for="f[email]">Email</label>
+                        	<input type="text" name="f[email]" id="f[email]" placeholder="Email">
+                        </div>
+                        <div class="form-group">
+                        	<label class="sr-only" for="f[dotaz]">Dotaz</label>
+                        	<textarea name="f[dotaz]" id="f[dotaz]" rows="3" placeholder="Dotaz"></textarea>
+                        </div>
+                        <div class="form-group">
+                        	<label class="sr-only" for="dotaz_odeslat">Odeslat</label>
+                        	<input class="button" type="submit" name="dotaz_odeslat" id="dotaz_odeslat" value="Odeslat">
+                        </div>
+                    	<input type="hidden" name="f[co]" value="Interiérové dveře do bytu">
+                    	<input class="sr-only" type="text" name="email">
+                  	</form>
+                  	  				</div>
+ 			</nav>
+		</header>  
+        <main>
+ 			<article>
+	<h2>Stránka nebyla nalezena</h2>
+	<div class="content-box">
+    	<h3>Stránka nebyla nalezena</h3>
+		<p>Vraťte se, prosím, na <a href="/" title="Úvodní stránka" aria-label="Úvodní stránka">úvodní stránku</a>.</p>
+	</div>
+</article>
+            
+                    </main>
+        <script>
+        	(function(c,o,r,e){
+            	c[e]=c[o]||[];
+            	var f=o.getElementsByTagName(r)[0], j=o.createElement(r);
+            	j.async=true;
+            	j.src='/themes/frontend/js/app.min.build.1705484253.js';
+            	f.parentNode.insertBefore(j,f);
+          	})(window,document,'script','applicationJS');
+        </script>
+        <!-- Facebook Pixel Code -->
+		<script>
+  			!function(f,b,e,v,n,t,s)
+          	{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+          	n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+          	if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+          	n.queue=[];t=b.createElement(e);t.async=!0;
+          	t.src=v;s=b.getElementsByTagName(e)[0];
+          	s.parentNode.insertBefore(t,s)}(window, document,'script',
+          	'https://connect.facebook.net/en_US/fbevents.js');
+          	fbq('init', '818941641979142');
+          	fbq('track', 'PageView');
+		</script>
+		<noscript><img height="1" width="1" alt="" style="display:none" src="https://www.facebook.com/tr?id=818941641979142&ev=PageView&noscript=1"></noscript>
+        <!-- End Facebook Pixel Code -->
+    	<script>
+  			var _gaq = _gaq || [];
+  			_gaq.push(['_setAccount', 'UA-4620838-53']);
+  			_gaq.push(['_trackPageview']);
+  			(function() {
+    			var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+    			ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+    			var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+  			})();
+		</script>
+		<script>
+			/* <![CDATA[ */
+			var seznam_retargeting_id = 16233;
+			/* ]]> */
+		</script>
+		<script src="//c.imedia.cz/js/retargeting.js"></script>
+	</body>
+</html>
